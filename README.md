@@ -15,7 +15,7 @@ The Skill proposes an indoor welcome and comfort check, pantry-based snacks, opt
 
 ## Use
 
-Open the [live demo](https://ladyriley.github.io/rilium-girls-night/) or download this repository's `index.html` and open it in a modern browser. The preview uses no external dependencies. The full Skill is distributed through Agensi at **$5 USD one-time**; its listing is **pending review**, so a public purchase link is not yet available. The paid card database and templates are intentionally excluded here.
+Open the [live demo](https://ladyriley.github.io/rilium-girls-night/) or download this repository's `index.html` and open it in a modern browser. The preview uses no external dependencies. The full Skill is [published on Agensi for $5 USD one-time](https://www.agensi.io/skills/girls-night-intelligent-sleepover-planner). The paid card database and templates are intentionally excluded here.
 
 ## Privacy and accessibility
 
@@ -23,6 +23,6 @@ Every participant can pass without explanation. Ask before photographing, record
 
 ## Version
 
-v1.0.0 · 2026-12-09. Public preview and full commercial package prepared. GitHub Pages preview verified; Agensi review pending.
+v1.0.0 · 2026-12-09. Public preview and full commercial package prepared. GitHub Pages preview verified; Agensi listing live at $5.
 
 © RILIUM. Public preview for personal evaluation; full package license governs commercial use and redistribution.
